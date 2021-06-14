@@ -3,5 +3,3 @@
 * **Providers** function as the ViewModel component containing the business logic as well as connecting the views to required services. Even if services used return a Future, the provider based on how the widget will use that data can decide to return a future or not.
 * **Services** contain main code needed to talk to a specific service being a backend service like Firebase or a service talking to native features on a certain platform. IMPORTANT NOTE: services are not initialized in the *flutter way*, i.e. as a part of the widget tree, but are instead created once as global objects. Services connected to *firestore*, all services that uses futures would return a future.
 * Models are used as a blueprint for the data used.
-
-![](https://drive.google.com/drive/u/0/folders/1BymuEbKVFM-V4nthKcmbPNOuWmTKWTyz)
