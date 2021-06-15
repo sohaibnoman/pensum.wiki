@@ -5,7 +5,7 @@
 * write test
 * run and fail test
 * write code and pass test
-* refactor
+* refactor (modify, change code to be more readable effective)
 * make a pull request
 * wait for approval, pull main and repeat
 
