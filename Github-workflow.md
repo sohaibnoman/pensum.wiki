@@ -9,5 +9,5 @@
 * make a pull request
 * wait for approval and repeat
 
-Integrate at least daily
+Work in tiny steps and integrate at least daily
 
