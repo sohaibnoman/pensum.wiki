@@ -7,7 +7,7 @@
 * write code and pass test
 * refactor
 * make a pull request
-* wait for approval and repeat
+* wait for approval, pull main and repeat
 
 Work in tiny steps and integrate at least daily
 
