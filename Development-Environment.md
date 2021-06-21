@@ -10,11 +10,17 @@ You will increase cloud function development by developing locally official docs
 https://firebase.google.com/docs/emulator-suite
 
 Start with installing npm instructions for Mac:
-    brew install node
+```
+brew install node
+```
 
 Then Install Firebase CLI (alternative way >curl -sL firebase.tools | bash)
-* npm install firebase-functions@latest firebase-admin@latest --save
-* npm install -g firebase-tools
+```
+npm install firebase-functions@latest firebase-admin@latest --save
+```
+```
+npm install -g firebase-tools
+```
 
 Login to be able to deploy to the project
 * firebase login
