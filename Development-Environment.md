@@ -15,3 +15,39 @@ Start with installing npm instructions for Mac:
 Then Install Firebase CLI (alternative way >curl -sL firebase.tools | bash)
 * npm install firebase-functions@latest firebase-admin@latest --save
 * npm install -g firebase-tools
+
+Login to be able to deploy to the project
+* firebase login
+Initialize the setup inside the project
+* firebase init
+For most of the selection the defaults are good enough for those a choice is needed there are screenshots below:
+
+Which Firebase CLI features do you want? This is to get a copy of the features from firebase locally, you can choose the ones you need, the default choice is to select all the app uses:
+* Database
+* Firestore
+* Functions
+* Storage
+* Emulators
+
+Project Setup
+* Use an existing project
+
+You should then choose:
+* Leaf-Dev-f3914
+
+What language would you like to write cloud functions?
+* Typescript
+
+ESLINT
+* n
+
+Emulators Setup:
+* Authentication Emulator
+* Firestore Emulator
+* Functions Emulator
+* Database Emulator
+* Storage Emulator
+
+Would you like to install the emulators now?
+* Y
+
