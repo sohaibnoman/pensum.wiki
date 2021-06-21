@@ -105,3 +105,13 @@ firebase deploy --only functions
 When creating a collection group query, remember to save the link for creating it so that it also can be added to the production database i.g.
 https://console.firebase.google.com/v1/r/project/production-database-name/firestore/indexes?create_exemption=Ck5wcm9qZWN0cy9sZWFmLWU1MmFhL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9mb2xsb3dpbmcvZmllbGRzL2lzYm4QAhoICgRpc2JuEAE
 
+### Create new Dev Environment
+If you need to make a clean dev environment, for the firebase backend this can be done with making a new firebase project. Then use leaf Helper directory to:
+* Add books
+* Make titles
+Then
+* Enable authentication
+* Copy over firestore rules and indexes from prod 
+* Copy over realtime db rules
+* push cloud function
+* Setup crashlytics
