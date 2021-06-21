@@ -109,7 +109,8 @@ https://console.firebase.google.com/v1/r/project/production-database-name/firest
 If you need to make a clean dev environment, for the firebase backend this can be done with making a new firebase project. Then use leaf Helper directory to:
 * Add books
 * Make titles
-Then
+
+Then inside the firebase console:
 * Enable authentication
 * Copy over firestore rules and indexes from prod 
 * Copy over realtime db rules
