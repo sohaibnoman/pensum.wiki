@@ -15,7 +15,7 @@ brew install node
 ```
 
 Then Install Firebase CLI (alternative way >curl -sL firebase.tools | bash)
-```bash
+```
 npm install firebase-functions@latest firebase-admin@latest --save
 ```
 ```
@@ -60,4 +60,48 @@ Emulators Setup:
 
 Would you like to install the emulators now?
 * Y
+
+Last thing is to uncomment the FIREBASE EMULATOR code lines in lib/main.dart and functions/src/index.ts !!! MAYBE NOT NEEDED AFTER STORAGE MULATOR INTRO
+
+Start the emulator 
+```
+firebase emulators:start
+```
+To export changes made on the firestore use (needs to be done while emulator is running, from another terminal)
+```
+firebase emulators:export ./dir
+```
+To import changes saved use
+```
+firebase emulators:start --import=./dir
+```
+To export on closing after importing a file use
+```
+firebase emulators:start --import=./dir --export-on-exit
+```
+
+PS: a file with examples of books should be in the project with name /firestore-data and commercial examples should be in /commercial-data
+
+Java is needed to run firestore (Mac instructions)
+```
+brew install java
+```
+then make a symlink. if the file does not exist or need to be updated, there is a nice explanation on how to achieve this in the linked medium article.
+https://medium.com/firebase-developers/how-to-import-production-data-from-cloud-firestore-to-the-local-emulator-e82ae1c6ed8 
+
+When testing cloud functions you write in Typescript. To test the functions they need to be compiled to javascript, when testing it can be cumbersome to compile all the time and a shortcut for ease is found here: https://firebase.googleblog.com/2018/01/streamline-typescript-development-cloud-functions.html 
+```
+./node_modules/.bin/tsc --watch
+```
+
+Deploy changes
+```
+firebase deploy
+```
+Deploy only functions changes
+```
+firebase deploy --only functions
+```
+When creating a collection group query, remember to save the link for creating it so that it also can be added to the production database i.g.
+https://console.firebase.google.com/v1/r/project/production-database-name/firestore/indexes?create_exemption=Ck5wcm9qZWN0cy9sZWFmLWU1MmFhL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9mb2xsb3dpbmcvZmllbGRzL2lzYm4QAhoICgRpc2JuEAE
 
