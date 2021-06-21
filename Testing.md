@@ -1,8 +1,7 @@
-# Testing Procedure 
-To test all the features follow these instructions, also there should be small integration tests for them to easily test. The philosophy here is that user testing is the most crucial part, so the steps are listed below. We skip integration testing as user testing is done and it has downsides such as reporting errors when not there, using a lot of time, time consuming to change as apps change often. Widget testing can test that widgets behaved as expected and unit testing can test that the business logic is correct; they are used to supplement the user testing.
+### Testing Procedure 
+To test all the features follow these instructions, also there should be small integration tests for them to easily test. The philosophy here is that user testing is the most crucial part, so the steps are listed below. We skip integration testing as user testing is done and it has downsides such as reporting errors when not there, using a lot of time, time consuming to change as apps change often. Widget testing can test that widgets behaved as expected and unit testing can test that the business logic is correct; they are used to supplement the user testing. DEVICE: IDEALLY HAVE ONE IPHONE (PROFILE MODE) AND ONE ANDROID
 
-DEVICE: IDEALLY HAVE ONE IPHONE (PROFILE MODE) AND ONE ANDROID
-
+### Manual tests
 Authentication
 * Try empty fields
 * Create a new user with wifi
@@ -76,7 +75,8 @@ Spesial Authentication: Delete the user
 * check that the other doesn't mess anything up
 * log in to another account who has been in touch with the deleted and check data functions as it should
 
-BDD tests (focus on the behavior what the system should do rather than the implementation how it should do it) in any test even at the unit test level) Test name should start with the word “Should” after that break that down to given, when then steps.
+### BDD tests 
+(focus on the behavior what the system should do rather than the implementation how it should do it) in any test even at the unit test level) Test name should start with the word “Should” after that break that down to given, when then steps.
 * When user updated image, the image should be updated on every place its shown
 * When user adds a deal it should be added for books and user profile and deals count should increment by 1
 * When user opens a bottomsheet it should be visible even with a keyboard on the screen
