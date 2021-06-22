@@ -1,4 +1,4 @@
-### Packages
+## Packages
 * Provider package is used to create a *MVVM* like architecture
 * **Pages** and **widgets** includes UI element referring to the View
 * **Providers** function as the ViewModel component containing the business logic as well as connecting the views to required services. Even if services used return a Future, the provider based on how the widget will use that data can decide to return a future or not.
@@ -9,13 +9,13 @@
 
 ![Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/flow_chart.png)
 
-### Dependencies
+## Dependencies
 
-#### Firebase
+### Firebase
 
 Firebase is essential dependency in Leaf, it cover the the complete back-end service including authentication, databases, storage, notifications and presence management. In this guid we will try to cover how firebase is used in this application and what some og the used philosophies are and what they try to achieve.
 
-##### Firestore
+### Firestore
 
 Firestore is store the majority of the data used in the app, the application is a heavy CRUD app without the firestorm data, there wont be a lot of data in the app. The first philosophy in firestore is to double store data i.g. Profile information might be in profiles, but will also be in deals and messages as they need the user name and user profile image. This goes against the convention, but is used as its more beneficial for our usage, why is that you may ask, lets look at some of the benefits:
 
