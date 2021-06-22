@@ -1,6 +1,6 @@
 This wiki is primarily aimed at engineers building Leaf.
 
-This is a guide on how Leaf is designed and structured ass well as how it should be developed. This wiki is a good resource for new developers to get answers on common questions they might face under development and also understand how the project works under the hood.
+This is a guide on how Leaf is designed and structured as well as how it should be developed. This wiki is a good resource for new developers to get answers on common questions they might face under development and also understand how the project works under the hood.
 
 It is recommended that you start out with getting you self familiar with the architecture, then going through development workflow and development environment before you start reading the testing and production pages. 
 
