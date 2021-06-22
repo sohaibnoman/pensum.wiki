@@ -10,3 +10,9 @@
 ![Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/flow_chart.png)
 
 ### Dependencies
+
+#### Firebase
+
+##### Firestore
+
+![Firestore Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/firestore_chart.png)
