@@ -7,15 +7,6 @@
 
 ### Data flow chart
 
-\-------------------------------------------------------------------------------\
-|<pre>                               Firebase                                   </pre>|\
-\-------------------------------------------------------------------------------\
-        |                         |
-        V                         V
-\-------------------       ------------------\
-|  Auth Service   |       |  Book Service  |
-\-------------------       ------------------\
-
 ![Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/flow_chart.png)
 
 ### Dependencies
