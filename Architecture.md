@@ -1,9 +1,9 @@
 ## Components
 * Provider package is used to create a *MVVM* like architecture
-* **Pages** and **widgets** includes UI element referring to the View
-* **Providers** function as the ViewModel component containing the business logic as well as connecting the views to required services. Even if services used return a Future, the provider based on how the widget will use that data can decide to return a future or not.
+* **Pages** and **widgets** includes UI element referring to the View, which reflects the modal and are reactive by that they change the modified parts when the model is re declared.
+* **Providers** function as the ViewModel component containing the business logic as well as binding the views to the modals. Even if services used return a Future for the model, the provider based on how the widget (View) will use that data can decide to return a future or not.
 * **Services** contain main code needed to talk to a specific service being a backend service like Firebase or a service talking to native features on a certain platform. IMPORTANT NOTE: services are not initialized in the *flutter way*, i.e. as a part of the widget tree, but are instead created once as global objects. Services connected to *firestore*, all services that uses futures would return a future.
-* Models are used as a blueprint for the data used.
+* Models are used as a blueprint for the data used. Models should be immutable and not changeable from inside, this is improvements from the imperative way where methods change the data and we wont know where to check to get the current values. When models are immutable they can only be changed when they are re declared in the constructer body i.e. declarative programming.
 
 ### Data flow chart
 
