@@ -7,7 +7,7 @@
 
 ### Data flow chart
 
-![Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/flow_chart.png)
+![Data Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/data_flow_chart.png)
 
 ## Dependencies
 
