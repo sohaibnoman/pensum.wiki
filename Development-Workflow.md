@@ -14,3 +14,6 @@ Work in tiny steps and integrate at least daily
 TDD: https://www.youtube.com/watch?v=llaUBH5oayw
 CI/Trunk based development: https://trunkbaseddevelopment.com/branch-for-release/
 
+https://www.youtube.com/watch?v=ykZbBD-CmP8
+
+https://guides.github.com/introduction/flow/
