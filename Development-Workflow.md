@@ -15,21 +15,29 @@ What is TDD?
 
 ### How to check code quality
 
-One important question
-
-### Not finished features in mainline
+One important question is how code quality can be checked when every one commits to the main branch. There two main ways we can practice Trunk based development, first we commit directly to the main branch this is usually done in small groups of developer. To compensate for the direct commits, we can practice pair programming where the review is being done ad the code is written and no Pull Requests is needed, the new programmers will then get a better guide into the code and coding practice, but fewer reviewers will get the chance to look at the changes being made. The other way is to use something called short lived feature branches, here the developer need to split his work into batches and for each batch he commits and makes a pull request. There reviewers can review the code and merge the changes into he main branch, some hiccups if the review period takes time, the developer will by held back so it should be done fast, and developers should make small batches and ideally commit multiple times a day, if the commit takes long time some benefits of trunk based development might be lost. Main tule: Work in tiny steps and integrate at least daily
 
 ### Continuous Integration vs Continuous Delivery vs Continuous Deployment
 
+coming soon...
+
+### Not finished features in mainline
+
+If a feature is not finished how can it be pushed into the production code in the main branch? The way to go around the hurdle is to use something called branch by abstraction. If some code is not done, most developers will be hesitant pushing it into the main branch. With branch by abstraction this can be done without messing up the production code, for simple usage the feature being worked on can be commented out, have a switch for tun on and off or just not be connected to the application while its not done, this way it can be pushed to the main branch and not break the application as well as other developers can see the changes being made and adapt their code to them.
+
+
+
 ......
 
-Work in tiny steps and integrate at least daily
+Main Sources:
+* TDD: https://www.youtube.com/watch?v=llaUBH5oayw
+* CI/Trunk based development: https://trunkbaseddevelopment.com/branch-for-release/
+* Trunk based development in VSCODE: https://www.youtube.com/watch?v=ykZbBD-CmP8
+* Github: https://guides.github.com/introduction/flow/
+* CI/CD: https://www.youtube.com/watch?v=aoMfbgF2D_4&list=LL&index=42
 
-TDD: https://www.youtube.com/watch?v=llaUBH5oayw
-CI/Trunk based development: https://trunkbaseddevelopment.com/branch-for-release/
+Additional resources:
+* https://www.youtube.com/watch?v=ZnVMsZX3WU0
 
-https://www.youtube.com/watch?v=ykZbBD-CmP8
-
-https://guides.github.com/introduction/flow/
 
 
