@@ -42,6 +42,7 @@ Main:
 
 Additional:
 * https://www.youtube.com/watch?v=ZnVMsZX3WU0
+* Google Trunk Based Development: https://cloud.google.com/architecture/devops/devops-tech-trunk-based-development
 
 
 
