@@ -7,7 +7,7 @@
 
 ### Data flow chart
 
-![Data Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/data_flow_chart.png)
+![Data Flow Chart](https://github.com/sohaibnoman/leaf/blob/main/wiki/data_flow_chart.png)
 
 ## Dependencies
 
@@ -23,4 +23,4 @@ Firestore is store the majority of the data used in the app, the application is 
 2. In flutter for each recipients we need to have a user document loaded in a stream builder which can be much code stacked together, it's easier to just load a document. You might wonder what about user updated in a single document, this can be achieved by cloud functions.
 
 Under is a graph for how database is stored in the firestore:
-![Firestore Chart](https://github.com/sohaibnoman/leaf/blob/main/screenshots/firestore_chart.png)
+![Firestore Chart](https://github.com/sohaibnoman/leaf/blob/main/wiki/firestore_chart.png)
