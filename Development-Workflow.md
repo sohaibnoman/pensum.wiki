@@ -19,6 +19,12 @@ One important question is how code quality can be checked when every one commits
 
 ### Continuous Integration vs Continuous Delivery vs Continuous Deployment
 
+Continuous Integration is that the code and all part of it is always integrated, this can be achieved with trunk based development and GitHub. If the source code is managed at GitHub and we always commit to the main branch the different features will almost always be integrated and in cases they are not, we can and should fix that early.
+
+Continuous Deployment has an extra step the code cant only be done and integration ready, it also need to pass automated test and be ready with confident for deployment and be deployed on the go.
+
+Continuous Delivery on the other Hans also required test focused and rest for deployment code, but unlike Continuous Deployment don't require it to be deployed, it need to be ready for deployment all the time, but we can choose not to deploy it for business reasons.
+
 coming soon...
 
 ### Not finished features in mainline
