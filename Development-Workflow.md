@@ -19,13 +19,13 @@ One important question is how code quality can be checked when every one commits
 
 ### Continuous Integration vs Continuous Delivery vs Continuous Deployment
 
-Continuous Integration is that the code and all part of it is always integrated, this can be achieved with trunk based development and GitHub. If the source code is managed at GitHub and we always commit to the main branch the different features will almost always be integrated and in cases they are not, we can and should fix that early.
+Continuous Integration (CI) is that the code and all part of it is always integrated, this can be achieved with trunk based development and GitHub. If the source code is managed at GitHub and we always commit to the main branch the different features will almost always be integrated and in cases they are not, we can and should fix that early.
 
-Continuous Deployment has an extra step the code cant only be done and integration ready, it also need to pass automated test and be ready with confident for deployment and be deployed on the go.
+Continuous Deployment (CD) has an extra step the code cant only be done and integration ready, it also need to pass automated test and be ready with confident for deployment and be deployed on the go.
 
-Continuous Delivery on the other Hans also required test focused and rest for deployment code, but unlike Continuous Deployment don't require it to be deployed, it need to be ready for deployment all the time, but we can choose not to deploy it for business reasons.
+Continuous Delivery (CD) on the other Hans also required test focused and rest for deployment code, but unlike Continuous Deployment don't require it to be deployed, it need to be ready for deployment all the time, but we can choose not to deploy it for business reasons.
 
-coming soon...
+At Leaf we practice CI/CD with the code always being integrated and ready for deployment, but we only deploy when ww se fit for updates. The integration step is covered by trunk based development and GitHub, while the Continuous Delivery part is taken care of by Github actions which run automated test and build the code, deployment is covered with CodeMagic, where we watch v* pattern tags and then deploy to the App stores.
 
 ### Not finished features in mainline
 
