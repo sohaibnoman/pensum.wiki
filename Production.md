@@ -1,1 +1,23 @@
-Production Guidelines
+# Production Guidelines
+
+First to put something into production, make sure relevant issues are done and the application is gone through the testing face. Then add a new tag
+
+```
+git tag vX.X.X
+``` 
+
+This will tag the current commit and you are rest to push, also `git tag` will show all available tags, to push run this command
+
+`git push --tags`
+
+Codemagic should catch this tag, and run the production workflow. When done you still need to submit the app for review on Apple Store Connect and publish reviewed changes on Goole Play Console.
+
+### Cherry Picking
+
+If some bugs wonders out on a release this need to be handled by fixing the bug in the main branch then, cherry picking into a release branch to create a release branch first enter the tagged version
+
+`git checkout vX.X.X`
+
+Now you can create a branch and switch to it with
+
+`git switch -c <branch-name>`
