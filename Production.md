@@ -46,7 +46,20 @@ To get inn multiple commits use
 git cherry-pick <commit-id1> <commit-id2> ...
 ```
 
-Now add a new tag and push to master, then switch back to main branch
+Now add a new tag and push to master, then switch back to main branch. If another push is needed with the same tag, the tag can be moved to another commit by
+
+1.Delete the tag on any remote before you push
+```
+git push origin :refs/tags/<tagname>
+```
+2. Replace the tag to reference the most recent commit
+```
+git tag -fa <tagname>
+```
+3. Push the tag to the remote origin
+```
+git push --tags
+```
 
 More info given here:
 * Git Tags: https://stackoverflow.com/questions/35979642/what-is-git-tag-how-to-create-tags-how-to-checkout-git-remote-tags
