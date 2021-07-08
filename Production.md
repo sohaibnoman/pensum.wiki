@@ -40,6 +40,12 @@ Then cherry pick that id inside the release branch
 git cherry-pick <commit-id>
 ```
 
+To get inn multiple commits use
+
+```
+git cherry-pick <commit-id1> <commit-id2> ...
+```
+
 Now add a new tag and push to master, then switch back to main branch
 
 More info given here:
