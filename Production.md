@@ -27,3 +27,6 @@ Now you can create a branch and switch to it with
 ```
 git switch -c <branch-name>
 ```
+
+More info given here:
+* Git Tags: https://stackoverflow.com/questions/35979642/what-is-git-tag-how-to-create-tags-how-to-checkout-git-remote-tags
