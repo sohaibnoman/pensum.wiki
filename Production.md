@@ -8,7 +8,7 @@ git tag vX.X.X
 
 This will tag the current commit and you are rest to push, also `git tag` will show all available tags, to push run this command
 
-`git push --tags`
+```git push --tags```
 
 Codemagic should catch this tag, and run the production workflow. When done you still need to submit the app for review on Apple Store Connect and publish reviewed changes on Goole Play Console.
 
@@ -16,8 +16,8 @@ Codemagic should catch this tag, and run the production workflow. When done you 
 
 If some bugs wonders out on a release this need to be handled by fixing the bug in the main branch then, cherry picking into a release branch to create a release branch first enter the tagged version
 
-`git checkout vX.X.X`
+```git checkout vX.X.X```
 
 Now you can create a branch and switch to it with
 
-`git switch -c <branch-name>`
+```git switch -c <branch-name>```
