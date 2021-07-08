@@ -28,5 +28,19 @@ Now you can create a branch and switch to it with
 git switch -c <branch-name>
 ```
 
+Find the id of the commit you want to cherry-pick should by 6 char id shown by
+
+`
+git log --decorate --oneline --graph --all
+`
+
+Then cherry pick that id inside the release branch
+
+`
+git cherry-pick <commit-id>
+`
+
+Now add a new tag and push to master, then switch back to main branch
+
 More info given here:
 * Git Tags: https://stackoverflow.com/questions/35979642/what-is-git-tag-how-to-create-tags-how-to-checkout-git-remote-tags
