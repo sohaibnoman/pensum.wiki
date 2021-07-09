@@ -43,6 +43,7 @@ Main:
 * Trunk based development in VSCODE: https://www.youtube.com/watch?v=ykZbBD-CmP8
 * Github: https://guides.github.com/introduction/flow/
 * CI/CD: https://www.youtube.com/watch?v=aoMfbgF2D_4&list=LL&index=42
+* Git workflows BitBucket: https://www.atlassian.com/git/tutorials/comparing-workflows#centralized-workflow
 
 Additional:
 * https://www.youtube.com/watch?v=ZnVMsZX3WU0
