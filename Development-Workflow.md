@@ -6,7 +6,7 @@ At Leaf we practice our workflow with trunk based development. What is trunk bas
 
 Trunk based development focuses on pushing all the commit directly to the trunk i.e the mainline or master branch. With this practice can everyone know the current state of the code and there is only one single line of truth which is the mainline. Some conflict will occur, but those will be minor and could be resolved in hours. It's important that people commit and push their changes frequently to the mainline so that issues can be seen and resolved quickly. The main or master branch is always integrated and with automated testing it should always be ready for production. We can then tag a certain version and deploy it, when an error occurs in deployment, branch out a release branch from that tag, fix the bug in MAIN branch then cherry pick it to the release branch and tag an update. Illustration given below.
 
-![01 Central Repository-svg](https://user-images.githubusercontent.com/42720743/125070115-f640a200-e0b7-11eb-8b36-348fdc08fded.png)
+![03 Mary's Repository-svg](https://user-images.githubusercontent.com/42720743/125070834-c8a82880-e0b8-11eb-9c80-3aeadde86de5.png)
 
 What is TDD? TDD is based on testing first principles i.g you write a test for a feature you want to add, se the test fail then write the code to make it pass. By test driven development you can always confirm that your test works an intended. A simple workflow is given below.
 
@@ -22,6 +22,8 @@ What is TDD? TDD is based on testing first principles i.g you write a test for a
 ### How to check code quality
 
 One important question is how code quality can be checked when every one commits to the main branch. There two main ways we can practice Trunk based development, first we commit directly to the main branch this is usually done in small groups of developer. To compensate for the direct commits, we can practice pair programming where the review is being done ad the code is written and no Pull Requests is needed, the new programmers will then get a better guide into the code and coding practice, but fewer reviewers will get the chance to look at the changes being made. The other way is to use something called short lived feature branches, here the developer need to split his work into batches and for each batch he commits and makes a pull request. There reviewers can review the code and merge the changes into he main branch, some hiccups if the review period takes time, the developer will by held back so it should be done fast, and developers should make small batches and ideally commit multiple times a day, if the commit takes long time some benefits of trunk based development might be lost. Main tule: Work in tiny steps and integrate at least daily
+
+![07-svg](https://user-images.githubusercontent.com/42720743/125070851-ce057300-e0b8-11eb-916d-0da3158d41b7.png)
 
 ### Continuous Integration vs Continuous Delivery vs Continuous Deployment
 
