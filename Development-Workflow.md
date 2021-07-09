@@ -10,7 +10,7 @@ Trunk based development focuses on pushing all the commit directly to the trunk 
 
 What is TDD? TDD is based on testing first principles i.g you write a test for a feature you want to add, se the test fail then write the code to make it pass, then refactor. By test driven development you can always confirm that your test works an intended. A simple workflow is given below.
 
-<img src="https://user-images.githubusercontent.com/42720743/125071265-5ab03100-e0b9-11eb-9349-0ef01c36f23a.png" width="400" />
+<img src="https://user-images.githubusercontent.com/42720743/125071265-5ab03100-e0b9-11eb-9349-0ef01c36f23a.png" width="300" />
 
 * clone repo
 * branch
