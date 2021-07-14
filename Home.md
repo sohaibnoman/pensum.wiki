@@ -4,7 +4,7 @@ This is a guide on how Leaf is designed and structured as well as how it should 
 
 It is recommended that you start out with getting your self familiar with the architecture, then going through development workflow and development environment before you start reading the testing and production pages. 
 
-During tough moments and decision making situation it may help to remember Leaf's core motto: We aim to build great products, which can benefit other people including our self, we promote products we self admire and want to be in existence i.e ethical persuasion. We strive to make the improvement, but the change can only come from God.
+During tough moments and decision making situation it may help to remember Leaf's core motto: We aim to build great products, which we our self desire, we promote products we self admire and want to be in existence i.e ethical persuasion. We strive and struggle to make the improvement, but the change and openings can only come from God. Remember that at leaf you are the experts that learn and do the great work, the administration and leader is there to facilitate for your so that you have everything you need to be sharp and efficient.
 
 ### Quick Tour
 * Code: Contains the source code, with description on how to install it locally in the README.md
