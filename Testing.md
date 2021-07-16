@@ -1,6 +1,8 @@
 ### Testing Procedure 
 To test all the features follow these instructions, also there should be small integration tests for them to easily test. The philosophy here is that user testing is the most crucial part, so the steps are listed below. We skip integration testing as user testing is done and it has downsides such as reporting errors when not there, using a lot of time, time consuming to change as apps change often. Widget testing can test that widgets behaved as expected and unit testing can test that the business logic is correct; they are used to supplement the user testing. DEVICE: IDEALLY HAVE ONE IPHONE (PROFILE MODE) AND ONE ANDROID
 
+Testing scroll sometimes need another syntax: https://stackoverflow.com/questions/56291806/flutter-how-to-test-the-scroll
+
 ### Manual tests
 Authentication
 * Try empty fields
