@@ -6,7 +6,8 @@ App previews maker:
 * https://appscreens.com
 
 App logo from material icons:
-* https://jossef.github.io/material-design-icons-iconfont/
+* https://romannurik.github.io/AndroidAssetStudio/index.html + some more
+* https://stackoverflow.com/questions/52726619/why-my-flutter-app-launcher-icon-in-a-circle-can-i-use-a-square-icon-to-replace
 
 Illustration useable inside the app:
 * https://www.manypixels.co/gallery
