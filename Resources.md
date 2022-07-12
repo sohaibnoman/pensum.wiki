@@ -13,6 +13,9 @@ Illustration useable inside the app:
 * https://www.manypixels.co/gallery
 * https://undraw.co
 
+Device images and information
+* https://gadgets360.com/mobiles/all-brands
+
 ## Language
 
 Language codes:
